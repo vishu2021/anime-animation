@@ -2,6 +2,9 @@
 A curated collection of **50+ creative animations and interactive UI components** built using **Anime.js, HTML, CSS, and JavaScript**.
 This repository showcases modern animation techniques used in real-world web applications including UI interactions, loaders, transitions, SVG animations, and micro-interactions.
 ---
+## 🎬 Animation Preview
+![Anime.js Demo](https://webartdevelopers.com/blog/wp-content/uploads/2020/10/anime-js-v3-logo-animation.gif)
+---
 ## 🚀 Features
 - 🎬 50+ animation examples
 - ⚡ Built with Anime.js (lightweight & powerful)
@@ -80,6 +83,7 @@ This repository showcases modern animation techniques used in real-world web app
 | 54-easings-animation | Easing showcase |
 ---
 ## 📸 Preview
+![Anime.js Demo](https://miro.medium.com/v2/1*zo1DZKICyPig3FmZS8yALw.png)
 ### 🎬 Example Animation
 ### 🎨 UI Animation
 ---
