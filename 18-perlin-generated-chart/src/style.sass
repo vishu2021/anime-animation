@@ -1,0 +1,75 @@
+*, *::before, *::after
+	margin: 0
+	padding: 0
+	box-sizing: border-box
+
+$black: #292829
+$grey: #E2DFDD
+$white: #FFFDFA
+
+body
+	height: 100vh
+	display: flex
+	justify-content: center
+	align-items: center
+	background: $white
+
+.perlin
+	position: absolute
+	top: 20px
+
+.first
+	$height: 85px
+	$bar-width: 12px
+	$bar-margin: 8px
+
+	position: relative
+	height: $height
+
+	.bars
+		display: flex
+		overflow: hidden
+
+	.bar
+		position: relative
+		top: $height - 12px
+		width: $bar-width
+		height: $height
+		box-sizing: content-box
+		outline: 2px solid $white
+		margin-right: $bar-margin
+		background-color: $black
+
+		&:last-of-type
+			margin-right: 0
+
+	.lines
+		$padding: 4px
+
+		position: absolute
+		top: -$padding
+		left: 0
+		height: calc(100% + #{$padding * 2})
+		width: 100%
+		display: flex
+		justify-content: space-between
+
+	.line
+		$width: 2px
+
+		position: relative
+		width: $width
+		height: 100%
+		background-color: $grey
+		margin: 0 ($bar-width / 2 - $width / 2)
+
+		p
+			position: absolute
+			top: calc(100% + 4px)
+			left: -$bar-width / 2 + $width / 2
+			width: $bar-width
+			text-align: center
+			font-family: 'M PLUS 1p', mono
+			font-size: 10px
+			font-weight: 500
+			color: #727071

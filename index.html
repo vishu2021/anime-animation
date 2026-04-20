@@ -1,0 +1,457 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="favicon.png" />
+    <title>Anime JS</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap");
+      * {
+        box-sizing: border-box;
+        font-family: "Montserrat", sans-serif;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #222;
+      }
+      main {
+        padding: 10px 10px 0;
+      }
+      h1 {
+        text-align: center;
+        margin: 0;
+        padding: 30px;
+      }
+      h1 a {
+        color: #fff;
+        font-size: 30px;
+        line-height: 1.6;
+        display: inline-block;
+        font-weight: normal;
+        font-weight: 700;
+      }
+      h1 a strong {
+        color: yellow;
+        font-weight: 800;
+      }
+      .hero {
+        padding: 10px;
+        border-radius: 4px;
+        background-color: #333;
+      }
+      .hero ul {
+        display: flex;
+        flex-wrap: wrap;
+        list-style: none;
+        justify-content: center;
+        padding: 0;
+        margin: 0;
+        counter-reset: section;
+        list-style-type: none;
+      }
+      .hero ul li {
+        padding: 0;
+        flex: 0 0 auto;
+        width: 20%;
+        position: relative;
+        border: 2px solid #444;
+      }
+      .hero ul li::before {
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+        position: absolute;
+        left: 0;
+        top: 0;
+        counter-increment: section;
+        content: counters(section, ".") ". ";
+        background: #222;
+        width: 50px;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 0;
+        transition: all 1s ease;
+      }
+      .hero ul li:hover::before {
+        color: #000;
+        background: #d1d100;
+      }
+      .hero ul li a {
+        display: flex;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+        padding: 10px 10px 10px 60px;
+        border-radius: 0;
+        text-decoration: none;
+        background-color: #000;
+        transition: all 1s ease;
+        height: 100%;
+        align-items: center;
+        width: 100%;
+        text-transform: capitalize;
+      }
+      .hero ul li:hover a {
+        color: #000;
+        background-color: #ffff00;
+      }
+      /* width */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+
+      /* Track */
+      ::-webkit-scrollbar-track {
+        background: #000;
+      }
+
+      /* Handle */
+      ::-webkit-scrollbar-thumb {
+        background: #333;
+      }
+
+      /* Handle on hover */
+      ::-webkit-scrollbar-thumb:hover {
+        background: #333;
+      }
+      .new-box-wrap {
+        background-color: #333;
+        width: 100%;
+        padding: 20px;
+        margin-top: 30px;
+      }
+      .new-box-wrap p {
+        color: #fff;
+        font-size: 28px;
+        font-weight: 800;
+        margin: 0 0 10px;
+        text-align: center;
+      }
+      .new-box-wrap-btns {
+        display: flex;
+        flex-wrap: wrap;
+        list-style: none;
+        justify-content: center;
+        padding: 0;
+        margin: 0;
+      }
+      .new-box-wrap-btns li {
+        padding: 4px;
+        flex: 0 0 auto;
+      }
+      .new-box-wrap-btns li a {
+        display: flex;
+        color: #fff;
+        font-size: 16px;
+        padding: 10px 30px;
+        border-radius: 100px;
+        text-decoration: none;
+        background-color: #000;
+        transition: all 1s ease;
+        height: 100%;
+        align-items: center;
+        width: 100%;
+        font-weight: 600;
+      }
+      .new-box-wrap-btns li a:hover {
+        color: #000;
+        background-color: yellow;
+      }
+      @media screen and (max-width: 767px) {
+        main,
+        .hero {
+          padding: 10px;
+        }
+        .hero ul {
+          flex-direction: column;
+        }
+        .hero ul li {
+          width: 100%;
+        }
+        .new-box-wrap p {
+          font-size: 20px;
+          font-weight: 600;
+        }
+      }
+      @media screen and (min-width: 768px) and (max-width: 1200px) {
+        .hero ul li {
+          width: 33.33333%;
+        }
+        .new-box-wrap p {
+          font-size: 20px;
+          font-weight: 700;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>
+        <a> <strong>Anime JS </strong> Projects</a>
+      </h1>
+      <section class="hero">
+        <ul> 
+          <li>
+            <a href="01-timeline" target="_blank">timeline</a>
+          </li>
+          <li>
+            <a href="02-ease-visualizer" target="_blank"> ease visualizer</a>
+          </li>
+          <li>
+            <a href="03-snake-highlight" target="_blank"> snake highlight</a>
+          </li>
+          <li>
+            <a href="04-basic-anime" target="_blank"> basic anime</a>
+          </li>
+          <li>
+            <a href="05-multiple-timing-values" target="_blank"> multiple timing values</a>
+          </li>
+          <li>
+            <a href="06-random-target-values " target="_blank">  random target values </a>
+          </li>
+          <li>
+            <a href="07-specific-property-parameters " target="_blank">  specific property parameters  </a>
+          </li>
+          <li>
+            <a href="08-specific-target-values " target="_blank">  specific target values  </a>
+          </li>
+          <li>
+            <a href="09-playback-controls " target="_blank"> playback controls  </a>
+          </li>
+          <li>
+            <a href="10-logo-animation " target="_blank">  logo animation </a>
+          </li>
+          <li>
+            <a href="11-social-networking-app  " target="_blank">Social Networking App   </a>
+          </li>
+          <li>
+            <a href="12-seamless-infinite-looping" target="_blank"> Seamless infinite looping animation   </a>
+          </li>
+          <li>
+            <a href="13-analog-clock  " target="_blank"> analog clock    </a>
+          </li>
+          <li>
+            <a href="14-switch-button  " target="_blank"> switch button    </a>
+          </li>
+          <li>
+            <a href="15-wave-animation  " target="_blank">   wave animation  </a>
+          </li>
+          <li>
+            <a href="16-letters-animation  " target="_blank">  letter animation  </a>
+          </li>
+          <li>
+            <a href="17-rocket-form-animation  " target="_blank"> rocket form animation    </a>
+          </li>
+          <li>
+            <a href="18-perlin-generated-chart  " target="_blank"> perlin generated chart    </a>
+          </li>
+          <li>
+            <a href="19-simple-campfire  " target="_blank"> simple campfire    </a>
+          </li>
+          <li>
+            <a href="20-bird-eye-view  " target="_blank">  bird eye view   </a>
+          </li>
+          <li>
+            <a href="21-solid-animation  " target="_blank">  solid animation   </a>
+          </li>
+          <li>
+            <a href="22-day-and-night-ui  " target="_blank">  day and night ui   </a>
+          </li>
+          <li>
+            <a href="23-navigation-sub-menu  " target="_blank">   navigation sub menu  </a>
+          </li>
+          <li>
+            <a href="24-runaway-button  " target="_blank">  runaway button   </a>
+          </li>
+          <li>
+            <a href="25-stress-test  " target="_blank"> stress test   </a>
+          </li>
+          <li>
+            <a href="26-cursor-click-effect " target="_blank">  cursor click effect   </a>
+          </li>
+          <li>
+            <a href="27-mouse-click-effect  " target="_blank"> mouse click effect   </a>
+          </li>
+          <li>
+            <a href="28-login-page  " target="_blank">  login page   </a>
+          </li>
+          <li>
+            <a href="29-error-page-404  " target="_blank">  404 error page    </a>
+          </li>
+          <li>
+            <a href="30-auto-height-on-click  " target="_blank">  auto height on click   </a>
+          </li>
+          <li>
+            <a href="31-kaleidotext  " target="_blank"> kaleido text  </a>
+          </li>
+          <li>
+            <a href="32-dark-light-mode-switch  " target="_blank"> dark light mode switch    </a>
+          </li>
+          <li>
+            <a href="33-flower-bee-timeline  " target="_blank"> flower bee timeline    </a>
+          </li>
+          <li>
+            <a href="34-day-night-toggle  " target="_blank"> day night toggle    </a>
+          </li>
+          <li>
+            <a href="35-thank-you  " target="_blank">   thank you  </a>
+          </li>
+          <li>
+            <a href="36-animated-svg-icons  " target="_blank">  animated SVG icons   </a>
+          </li>
+          <li>
+            <a href="37-faith-progress  " target="_blank">   faith progress  </a>
+          </li>
+          <li>
+            <a href="38-map-icon-anime  " target="_blank">   map icon anime  </a>
+          </li> 
+          <li>
+            <a href="39-scroll-magic  " target="_blank"> scroll magic   </a>
+          </li>
+          <li>
+            <a href="40-product-delivery-status-card  " target="_blank">  product delivery status card   </a>
+          </li>
+          <li>
+            <a href="41-elastic-range-input  " target="_blank">  elastic range input   </a>
+          </li>
+          <li>
+            <a href="42-hand-written-svg-text  " target="_blank">  hand written svg text   </a>
+          </li>
+          <li>
+            <a href=" 43-neon-effect " target="_blank">   neon effect  </a>
+          </li>
+          <li>
+            <a href="44-submit-button  " target="_blank">  submit button   </a>
+          </li>
+          <li>
+            <a href="45-tree-leaves-fall  " target="_blank">   tree leaves fall  </a>
+          </li>
+          <li>
+            <a href="46-reveal-effects  " target="_blank">   reveal effects  </a>
+          </li>
+          <li>
+            <a href="47-controlled-analog-clock  " target="_blank"> controlled analog clock   </a>
+          </li>
+          <li>
+            <a href="48-school-svg-image  " target="_blank">   school SVG image  </a>
+          </li>
+          <li>
+            <a href="49-svg-the-bomb  " target="_blank"> SVG the bomb    </a>
+          </li>
+          <li>
+            <a href="50-svg-navigation-menu  " target="_blank">  SVG navigation menu   </a>
+          </li>
+          <li>
+            <a href="51-starlink  " target="_blank"> star link logo  </a>
+          </li>
+          <li>
+            <a href="52-advanced-stagger  " target="_blank">   advanced stagger  </a>
+          </li> 
+          <li>
+            <a href="53-layered-animations  " target="_blank"> layered animations   </a>
+          </li>
+          <li>
+            <a href="54-easings-animations  " target="_blank">   easings  animations  </a>
+          </li>
+          <li>
+            <a href="55-text-loader  " target="_blank"> text loader   </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li> <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="  " target="_blank">    </a>
+          </li>
+          <li>
+            <a href="https://codepen.io/topic/anime/picks" target="_blank">Codepen 1 </a>
+          </li>
+          <li>
+            <a href="https://codepen.io/tag/animejs" target="_blank">Codepen 2</a>
+          </li>
+          <li>
+            <a href="https://codepen.io/tag/anime-js" target="_blank">Codepen 3</a>
+          </li> 
+          <li>
+            <a href="https://animejs.com/documentation/" target="_blank">Documentation </a>
+          </li>
+          
+        </ul>
+      </section>
+    </main>
+   
+  
+   
+  </body>
+</html>

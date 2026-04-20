@@ -1,0 +1,30 @@
+body {
+  overflow: hidden;
+  background-color: #e8eaf6;
+}
+
+.animate-box {
+  width: 30rem;
+  height: 30rem;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.svg-container {
+  width: 30rem;
+  height: 30rem;
+}
+.sun-circle {
+  fill: #5c6bc0;
+}
+.moon-shadow {
+  fill: #5c6bc0;
+}
+
+.sun-rays {
+  stroke: #5c6bc0;
+  stroke-width: 8;
+  stroke-linecap: round;
+}

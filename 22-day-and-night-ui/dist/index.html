@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>CodePen - Day and Night UI Animation</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<div class="animate-box">
+    <svg class="svg-container" viewBox="-50 -50 200 200">
+      <circle cx="50" cy="50" r="40" class="sun-circle" />
+      <circle cx="72" cy="34" r="40" class="moon-shadow" />
+
+      <line x1="50" y1="-25" x2="50" y2="-5" class="sun-rays" />
+      <line x1="50" y1="125" x2="50" y2="105" class="sun-rays" />
+
+      <line x1="-25" y1="50" x2="-5" y2="50" class="sun-rays" />
+      <line x1="125" y1="50" x2="105" y2="50" class="sun-rays" />
+
+      <line x1="-5" y1="-5" x2="10" y2="10" class="sun-rays" />
+      <line x1="90" y1="90" x2="105" y2="105" class="sun-rays" />
+
+      <line x1="15" y1="85" x2="-5" y2="105" class="sun-rays" />
+      <line x1="105" y1="-5" x2="85" y2="15" class="sun-rays" />
+
+      Sorry, your browser does not support inline SVG.
+    </svg>
+
+  </div>
+<!-- partial -->
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.0/anime.min.js'></script><script  src="./script.js"></script>
+
+</body>
+</html>
